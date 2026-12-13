@@ -1,0 +1,15 @@
+
+# Arquivos compilados
+/build/
+/dist/
+
+# Configurações pessoais do NetBeans
+/nbproject/private/
+
+# Arquivos temporários
+*.class
+*.log
+
+# Configurações de IDE
+.idea/
+.vscode/
